@@ -1,0 +1,96 @@
+{
+  "trajectories_per_cell": 20000,
+  "attempt_seconds": 0.4,
+  "cells": {
+    "0.05": {
+      "no_retry": {
+        "success_pct": 94.77,
+        "dup_effects_per_1000": 0.0,
+        "dup_trajectories_pct": 0.0,
+        "mean_attempts": 1.0,
+        "mean_wall_s": 0.4
+      },
+      "blind_retry_3": {
+        "success_pct": 100.0,
+        "dup_effects_per_1000": 26.4,
+        "dup_trajectories_pct": 2.59,
+        "mean_attempts": 1.05,
+        "mean_wall_s": 0.42
+      },
+      "backoff_retry_3": {
+        "success_pct": 99.99,
+        "dup_effects_per_1000": 27.1,
+        "dup_trajectories_pct": 2.65,
+        "mean_attempts": 1.054,
+        "mean_wall_s": 0.477
+      },
+      "keyed_retry_3": {
+        "success_pct": 99.98,
+        "dup_effects_per_1000": 0.0,
+        "dup_trajectories_pct": 0.0,
+        "mean_attempts": 1.054,
+        "mean_wall_s": 0.421
+      }
+    },
+    "0.2": {
+      "no_retry": {
+        "success_pct": 79.87,
+        "dup_effects_per_1000": 0.0,
+        "dup_trajectories_pct": 0.0,
+        "mean_attempts": 1.0,
+        "mean_wall_s": 0.4
+      },
+      "blind_retry_3": {
+        "success_pct": 99.23,
+        "dup_effects_per_1000": 117.5,
+        "dup_trajectories_pct": 10.93,
+        "mean_attempts": 1.24,
+        "mean_wall_s": 0.496
+      },
+      "backoff_retry_3": {
+        "success_pct": 99.27,
+        "dup_effects_per_1000": 113.2,
+        "dup_trajectories_pct": 10.52,
+        "mean_attempts": 1.235,
+        "mean_wall_s": 0.766
+      },
+      "keyed_retry_3": {
+        "success_pct": 99.23,
+        "dup_effects_per_1000": 0.0,
+        "dup_trajectories_pct": 0.0,
+        "mean_attempts": 1.235,
+        "mean_wall_s": 0.494
+      }
+    },
+    "0.5": {
+      "no_retry": {
+        "success_pct": 49.87,
+        "dup_effects_per_1000": 0.0,
+        "dup_trajectories_pct": 0.0,
+        "mean_attempts": 1.0,
+        "mean_wall_s": 0.4
+      },
+      "blind_retry_3": {
+        "success_pct": 87.23,
+        "dup_effects_per_1000": 330.6,
+        "dup_trajectories_pct": 28.43,
+        "mean_attempts": 1.754,
+        "mean_wall_s": 0.701
+      },
+      "backoff_retry_3": {
+        "success_pct": 87.9,
+        "dup_effects_per_1000": 323.1,
+        "dup_trajectories_pct": 27.79,
+        "mean_attempts": 1.742,
+        "mean_wall_s": 1.684
+      },
+      "keyed_retry_3": {
+        "success_pct": 87.31,
+        "dup_effects_per_1000": 0.0,
+        "dup_trajectories_pct": 0.0,
+        "mean_attempts": 1.754,
+        "mean_wall_s": 0.702
+      }
+    }
+  }
+}
